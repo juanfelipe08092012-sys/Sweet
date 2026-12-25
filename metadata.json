@@ -1,0 +1,6 @@
+{
+  "name": "Orbis // Lunar Frontier",
+  "description": "Cinematic full-viewport lunar frontier hero with cursor-scrubbed dual video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
